@@ -1,0 +1,130 @@
+.product-details {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 32px;
+}
+
+.back-link {
+  display: inline-block;
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+.back-link:hover {
+  color: #1f2937;
+}
+
+.details-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+
+.details-image-wrap {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  height: 380px;
+}
+
+.details-image-wrap img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.details-category {
+  font-size: 13px;
+  text-transform: uppercase;
+  color: #9ca3af;
+  font-weight: 600;
+  margin: 0 0 8px;
+}
+
+.details-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0 0 12px;
+}
+
+.details-rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #4b5563;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.details-price {
+  font-size: 28px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 16px;
+}
+
+.details-description {
+  color: #4b5563;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.add-to-cart-btn-large {
+  background-color: #1f2937;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 28px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-to-cart-btn-large:hover {
+  background-color: #111827;
+}
+
+.details-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.details-wishlist-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 14px 18px;
+  color: #374151;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.details-wishlist-btn.active {
+  color: #e94560;
+  border-color: #e94560;
+}
+
+@media (max-width: 768px) {
+  .details-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .details-image-wrap {
+    height: 280px;
+  }
+
+  .details-actions {
+    flex-wrap: wrap;
+  }
+}

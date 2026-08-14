@@ -1,0 +1,122 @@
+.header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 14px 32px;
+  background-color: #14161a;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.logo-pro {
+  color: #ffffff;
+}
+
+.logo-shop {
+  color: #f5b301;
+}
+
+.search-bar {
+  flex: 1;
+  max-width: 560px;
+  display: flex;
+}
+
+.search-bar input {
+  flex: 1;
+  border: none;
+  border-radius: 4px 0 0 4px;
+  padding: 10px 14px;
+  font-size: 14px;
+  outline: none;
+}
+
+.search-bar button {
+  background-color: #f5b301;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  padding: 0 18px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #14161a;
+  cursor: pointer;
+}
+
+.search-bar button:hover {
+  background-color: #e0a400;
+}
+
+.header-icons {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-left: auto;
+}
+
+.header-icon-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  color: #ffffff;
+  text-decoration: none;
+  position: relative;
+}
+
+.header-icon-item span {
+  font-size: 10px;
+  color: #9ca3af;
+  white-space: nowrap;
+}
+
+.cart-icon-item {
+  cursor: pointer;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background-color: #f5b301;
+  color: #14161a;
+  font-size: 10px;
+  font-weight: 700;
+  min-width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 3px;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 14px 16px;
+  }
+
+  .search-bar {
+    order: 3;
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .header-icons {
+    margin-left: 0;
+    gap: 16px;
+  }
+
+  .header-icon-item span {
+    display: none;
+  }
+}
